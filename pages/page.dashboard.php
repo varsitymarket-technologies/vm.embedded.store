@@ -60,6 +60,19 @@ $store_url = __WEBSITE_URL__ ?? '#';
             </div>
         </section>
 
+
+        
+        <section class="mt-6 rounded-3xl border border-white/10 bg-[#202123] overflow-hidden shadow-[0_18px_45px_rgba(0,0,0,0.24)]">
+            <div class="px-5 py-3 border-b border-white/10 flex items-center justify-between bg-white/5">
+                <div>
+                    <h2 class="text-sm font-semibold text-white">Live preview</h2>
+                    <p class="text-xs text-zinc-500"></p>
+                </div>
+                <span class="text-zinc-500 text-xs font-mono select-all"><?php echo htmlspecialchars($store_domain, ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <iframe src="<?php echo htmlspecialchars($store_url, ENT_QUOTES, 'UTF-8'); ?>" class="w-full border-none bg-white" style="height: 65vh;" frameborder="0"></iframe>
+        </section>
+
         <section class="mt-6 rounded-3xl border border-white/10 bg-[#202123] p-5 shadow-[0_18px_45px_rgba(0,0,0,0.24)]">
             <div class="flex items-center justify-between">
                 <div>
@@ -208,15 +221,5 @@ $store_url = __WEBSITE_URL__ ?? '#';
             })();
         </script>
 
-        <section class="mt-6 rounded-3xl border border-white/10 bg-[#202123] overflow-hidden shadow-[0_18px_45px_rgba(0,0,0,0.24)]">
-            <div class="px-5 py-3 border-b border-white/10 flex items-center justify-between bg-white/5">
-                <div>
-                    <h2 class="text-sm font-semibold text-white">Live preview</h2>
-                    <p class="text-xs text-zinc-500"></p>
-                </div>
-                <span class="text-zinc-500 text-xs font-mono select-all"><?php echo htmlspecialchars($store_domain, ENT_QUOTES, 'UTF-8'); ?></span>
-            </div>
-            <iframe src="<?php echo htmlspecialchars($store_url, ENT_QUOTES, 'UTF-8'); ?>" class="w-full border-none bg-white" style="height: 65vh;" frameborder="0"></iframe>
-        </section>
     </main>
 </div>
