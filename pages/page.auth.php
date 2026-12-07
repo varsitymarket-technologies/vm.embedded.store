@@ -78,6 +78,15 @@ function vm_auth_start_session(array $account): void
 
 vm_auth_prepare_schema($auth_db);
 
+
+if (isset($_SERVER['APK_PORTAL'])){
+    if ($_SERVER['APK_PORTAL'] == TRUE){
+        header("Location: https://portal.varsitymarket.co.za/services/");
+        exit();
+        # Redirect to the portal web page.
+    }
+}
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $action = $_POST['action'] ?? '';
     $email = strtolower(trim((string) ($_POST['email'] ?? '')));
