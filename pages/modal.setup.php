@@ -641,10 +641,6 @@
                     <span>Launch</span>
                 </li>
             </ul>
-            <div class="sidebar-footer">
-                <span>Ambient FX</span>
-                <button type="button" class="ambient-toggle" id="ambientToggle">Pause</button>
-            </div>
         </aside>
 
         <!-- Content Area -->
