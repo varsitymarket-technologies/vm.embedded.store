@@ -687,7 +687,7 @@ foreach ($products as $p) {
             <div class="flex items-center gap-2">
                 <button onclick="openImportModal()"
                     class="bg-gray-700 hover:bg-gray-600 text-white px-4 py-2.5 rounded-lg flex items-center gap-2 transition-all duration-200 font-medium text-sm border border-white/5">
-                    <i class="bi bi-cloud-upload"></i> Import from Shopify
+                    <i class="bi bi-cloud-upload"></i> Import Products
                 </button>
                 <button onclick="openModal('add')"
                     class="bg-purple-600 hover:bg-purple-500 text-white px-5 py-2.5 rounded-lg flex items-center gap-2 transition-all duration-200 font-medium text-sm shadow-lg shadow-purple-600/20 hover:shadow-purple-500/30">
